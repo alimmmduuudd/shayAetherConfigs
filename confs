@@ -4,8 +4,8 @@ aether://162.159.199.2:500?protocol=masque&scan=ironclad&ip=v4&transport=h3#MASQ
 aether://162.159.198.1:500?protocol=masque&scan=ironclad&ip=v4&transport=h3#MASQUE%20QUIC%20mci%20%2F%203
 aether://162.159.198.2:500?protocol=masque&scan=ironclad&ip=v4&transport=h3#MASQUE%20QUIC%20mci%20%2F%204
 
-aether://162.159.198.2:8095?protocol=masque&scan=ironclad&ip=v4&transport=h3#MASQUE%20QUIC%20mci%20%2F%205
-
+aether://162.159.198.1:8095?protocol=masque&scan=ironclad&ip=v4&transport=h3#MASQUE%20QUIC%20mci%20%2F%205
+aether://162.159.198.2:8095?protocol=masque&scan=ironclad&ip=v4&transport=h3#MASQUE%20QUIC%20mci%20%2F%206
 
 aether://162.159.199.1:500?protocol=masque&scan=ironclad&ip=both&transport=h3&sni=hcaptcha.com&psiphon=chain&psiphon_mode=auto&region=NL#MASQUE%20QUIC%20%F0%9F%87%B3%F0%9F%87%B1%20mci%20%2F%201
 aether://162.159.199.2:500?protocol=masque&scan=ironclad&ip=both&transport=h3&sni=hcaptcha.com&psiphon=chain&psiphon_mode=auto&region=NL#MASQUE%20QUIC%20%F0%9F%87%B3%F0%9F%87%B1%20mci%20%2F%202
